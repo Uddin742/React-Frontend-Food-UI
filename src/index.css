@@ -1,0 +1,190 @@
+/* Global Reset and Imports */
+@import url('https://fonts.googleapis.com/css2?family=Praise&display=swap');
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fff;
+  color: #222;
+  min-width: 320px;
+  min-height: 100vh;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Header styles */
+.menu-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 80px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  z-index: 1000;
+}
+
+/* Fonts */
+.font-praise {
+  font-family: 'Praise', cursive !important;
+}
+
+.logo {
+  font-family: 'Praise', cursive, sans-serif;
+  font-size: 2em;
+  color: #F72D57;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Navigation */
+.nav-bar {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: #222;
+  text-decoration: none;
+  font-size: 1.1em;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  padding: 2px 0;
+  transition: color 0.2s;
+}
+
+.nav-links li a.active,
+.nav-links li a:hover {
+  color: #F72D57;
+}
+
+/* Buttons */
+.signup-btn {
+  background: #F72D57;
+  color: #fff;
+  border-radius: 6px;
+  padding: 10px 28px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background 0.2s;
+}
+
+.signup-btn:hover {
+  background: #fff;
+  color: #F72D57;
+  border-radius: 6px;
+  border-color: #F72D57;
+}
+
+/* Cards */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 100px;
+  padding-left: 8px;
+  /* prevent sticking to window */
+  padding-right: 8px;
+}
+
+/* About / Get-to-know sections */
+.get-to-know-section {
+  margin: 80px auto 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+
+/* Popular categories */
+.popular-category-section {
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* Frontpage container */
+.frontpage-container {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  padding-left: 16px;
+  padding-right: 16px;
+
+}
+
+/* Footer */
+.footer-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+
+  .cards-container,
+  .get-to-know-section,
+  .popular-category-section,
+  .frontpage-container,
+  .footer-main {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+
+
+/* Arrow colors */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #F72D57 !important;
+  /* your desired pink/red color */
+}
+
+/* Lower the pagination dots */
+/* .swiper-pagination {
+  bottom: -20px !important;
+  margin-bottom: 10px;
+
+} */
+
+/* Optional: increase dot size */
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background: #eee;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #F72D57 !important;
+}
